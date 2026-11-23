@@ -8,19 +8,19 @@ Data setiap pengguna tersimpan di browser masing-masing (localStorage).
 ## Isi folder
 
 ```
-index.html              Halaman utama
+index.html              Seluruh aplikasi (tampilan + kode) dalam satu file
 favicon.svg             Ikon tab browser
 manifest.webmanifest    Agar bisa "Tambahkan ke layar utama" di HP
-assets/css/             Gaya tampilan
-assets/js/              Kode aplikasi
 README.md               Panduan ini
 ```
+
+Yang wajib ada di GitHub hanya `index.html`. Dua file lainnya pelengkap.
 
 ## 1. Upload ke GitHub (lewat browser, tanpa aplikasi tambahan)
 
 1. Buka https://github.com/new, isi nama repo (misalnya `my-progress-40-day`), pilih **Public** atau **Private**, lalu klik **Create repository**.
 2. Di halaman repo yang baru, klik tautan **uploading an existing file**.
-3. Ekstrak zip ini dulu di komputer. Buka folder `my-progress-40-day-web`, pilih **semua isinya** (index.html, favicon.svg, manifest.webmanifest, README.md, dan folder assets), lalu seret ke halaman GitHub.
+3. Ekstrak zip ini dulu di komputer. Buka folder `my-progress-40-day-web`, pilih **semua isinya** (index.html, favicon.svg, manifest.webmanifest, README.md), lalu seret ke halaman GitHub.
    - Yang diunggah adalah isi folder, bukan file zip-nya.
    - Pastikan `index.html` berada di tingkat paling atas repo, bukan di dalam subfolder.
 4. Klik **Commit changes**.
@@ -40,6 +40,13 @@ Setiap kali file di GitHub diperbarui, Vercel otomatis memperbarui website.
 ## Mencoba di komputer sendiri
 
 Klik dua kali `index.html` untuk membukanya di browser. Bila ada browser yang membatasi file lokal, jalankan server kecil di folder ini, misalnya `npx serve .`, lalu buka alamat yang muncul.
+
+## Bila halaman kosong atau tidak tampil
+
+1. Tekan **Ctrl+Shift+R** untuk memuat ulang tanpa cache.
+2. Di GitHub, pastikan `index.html` yang ada adalah versi terbaru (ukurannya sekitar 400 KB).
+3. Di Vercel, buka tab **Deployments** dan pastikan deploy terakhir berstatus **Ready**.
+4. Bila masih bermasalah, tekan **F12 → Console** dan kirim tangkapan layar pesan merahnya.
 
 ## Catatan penting
 
