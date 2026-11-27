@@ -1,0 +1,6 @@
+Taruh gambar portofolio di sini (JPG, 1600x900, rasio 16:9):
+- proyek-1.jpg  Iklan Reels
+- proyek-2.jpg  Video company profile
+- proyek-3.jpg  Logo & desain
+- proyek-4.jpg  Website
+Selama file belum ada, kartu proyek memakai warna gradasi.

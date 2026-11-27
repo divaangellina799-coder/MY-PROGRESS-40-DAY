@@ -1,0 +1,3 @@
+hero.mp4  : video latar hero (potongan trailer 10-15 detik, tanpa suara, di bawah 3 MB, rasio 16:9).
+            Kalau file ini ada, website memakainya. Kalau tidak ada, otomatis memakai trailer Mlampah dari YouTube.
+museum-pln.mp4 : portofolio Museum PLN (sudah ada).
